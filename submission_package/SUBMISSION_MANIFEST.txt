@@ -1,0 +1,18 @@
+AIML PRACTICAL EXAMINATION — SUBMISSION PACKAGE MANIFEST
+Project Title: Hotel Booking Demand Machine Learning System
+Candidate: Student / Candidate
+Seat Number: AIML-2026-084
+PRN: 72184920B
+Course: Artificial Intelligence & Machine Learning Practical Examination
+Dataset SHA-256: 7c2ae42a7353905ea136e5c2287f17c92c5435826598bfbb8491c6f0c7b1fc06
+
+PACKAGE CONTENTS:
+1. hotel_booking_demand_report.pdf    - Comprehensive PDF examination report with embedded charts and code
+2. hotel_booking_demand_walkthrough.ipynb - Step-by-step runnable Jupyter notebook
+3. viva_presentation.md               - Complete Viva Voce slide deck & Q&A preparation guide
+4. metrics.json                       - Full benchmark metrics across all 10 trained algorithms
+5. splits.json                        - Reproducible 80/20 train/test splits & 5-fold CV indexes (seed 42)
+6. chart_data.json                    - ROC, PR curves, K-means curves, actual-vs-predicted coordinates
+7. eda_plots/                         - High-resolution visualizations (5 EDA charts + 2D PCA projection)
+8. README.md                          - Project overview, commands, latency benchmarks & setup instructions
+9. requirements.txt                   - Python dependencies
